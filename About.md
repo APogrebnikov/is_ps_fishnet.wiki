@@ -1,5 +1,6 @@
 # Wiki по проекту "Невод"
 ![Fishnet](https://github.com/APogrebnikov/is_ps_fishnet/blob/master/web/logo.png)
+
 Проект создается в рамках летней школы Intersystems "Профессиональный старт".
 
 
